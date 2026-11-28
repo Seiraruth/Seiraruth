@@ -1,4 +1,6 @@
-![Profile Views](https://komarev.com/ghpvc/?username=Seiraruth&color=2bbc8a&style=flat-square&label=Profile+Views)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Seiraruth&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0d0b14" alt="Profile views" />
+</p>
 
 <p align="center">
   <a href="https://discord.com/users/466914522771357696">
@@ -8,4 +10,6 @@
 
 ---
 
-![Metrics](https://raw.githubusercontent.com/Seiraruth/Seiraruth/main/github-metrics.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Seiraruth/Seiraruth/main/github-metrics.svg" alt="GitHub Metrics" />
+</p>
