@@ -36,3 +36,48 @@ jobs:
           # Recently starred repositories
           plugin_stars: yes
           plugin_stars_limit: 4
+
+          # Dark violet card styling
+          extras_css: |
+            :root {
+              --color-calendar-graph-day-bg: #1b1430;
+              --color-calendar-graph-day-border: #30204f;
+              --color-calendar-graph-day-L1-bg: #4c1d95;
+              --color-calendar-graph-day-L2-bg: #6d28d9;
+              --color-calendar-graph-day-L3-bg: #8b5cf6;
+              --color-calendar-graph-day-L4-bg: #c4b5fd;
+              --color-calendar-graph-day-L1-border: #30204f;
+              --color-calendar-graph-day-L2-border: #30204f;
+              --color-calendar-graph-day-L3-border: #30204f;
+              --color-calendar-graph-day-L4-border: #30204f;
+            }
+            .items-wrapper {
+              box-sizing: border-box;
+              padding: 12px;
+              color: #e9e3f5 !important;
+              background: #0d0b14 !important;
+              border: 1px solid #7042f8 !important;
+              border-radius: 12px;
+            }
+            h1, h2, h3 {
+              color: #b794ff !important;
+            }
+            .field, .repository .description, .repository .infos {
+              color: #d5cde3 !important;
+            }
+            .field svg {
+              fill: #a78bfa !important;
+            }
+            .repository .name span:first-child {
+              color: #c4b5fd !important;
+            }
+            .repository .name span:last-child {
+              color: #a89bbd !important;
+            }
+            code, span.code {
+              color: #f3d36b !important;
+              background-color: #241b35 !important;
+            }
+            .calendar .day {
+              outline-color: #30204f !important;
+            }
