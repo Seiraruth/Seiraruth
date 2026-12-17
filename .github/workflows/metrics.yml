@@ -27,7 +27,7 @@ jobs:
           plugin_isocalendar_duration: half-year
 
           # Lines of code pushed
-          plugin_lines: yes
+          plugin_lines: no
           plugin_lines_sections: repositories
           plugin_lines_delay: 30
           plugin_lines_repositories_limit: 10
